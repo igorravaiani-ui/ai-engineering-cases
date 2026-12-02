@@ -2,8 +2,6 @@
 
 Semantic candidate selection for a restaurant-discovery product, plus an internal playground for evaluating ranking quality with design and partner teams before reaching consumers.
 
-Versão em português para edição: [README.pt-BR.md](README.pt-BR.md).
-
 ## At a Glance
 
 **What:** Semantic search service that ranks restaurant candidates by intent ("romantic Japanese") plus an internal playground for evaluating results before production.
