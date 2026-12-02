@@ -2,8 +2,6 @@
 
 Observability for the whole discovery path: inference and ranking health, and search quality, including the searches this flow does not cover by design. It reads metrics, attaches deploy context, explains the signal in plain language, and posts that to chat.
 
-Versão em português para edição: [README.pt-BR.md](README.pt-BR.md).
-
 ## At a Glance
 
 **What:** Observability for the full discovery path. It watches inference (errors, dependencies, latency, circuit breaker) and search (coverage, empty results, match confidence), and it says what sits outside the service.
