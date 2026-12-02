@@ -2,8 +2,6 @@
 
 A hybrid moderation pipeline that combines lexical matching, semantic embeddings, and LLM escalation to automatically approve or reject user-generated content. Processes ~60% of submissions automatically with a 3% error rate, and cut the cost of the moderation operation as a whole by 74%.
 
-Versão em português para edição: [README.pt-BR.md](README.pt-BR.md).
-
 ## At a Glance
 
 **What:** Hybrid moderation pipeline (semantic + lexical + LLM escalation) that auto-approves/rejects user reviews at scale.
